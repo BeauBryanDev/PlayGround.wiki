@@ -1,6 +1,6 @@
 # Hello World, Wellcome to my PlayGround.
 
-A Built-Place to Practice Data Structures and Algorithms .
+A Built-in Place to Practice Data Structures and Algorithms .
 
 ## Content 
 
