@@ -4,5 +4,5 @@ Directories Explorer
 * [Content](./content)
 * [DataStructures](./dsa)
 * [Algorithms](./Algorithms)
-* [SortingAlgorithms](./Sorting)
+* [SortingAlgorithms](./SortingAlgorithms)
 
