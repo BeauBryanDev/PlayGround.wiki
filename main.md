@@ -1,4 +1,4 @@
-https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Hello%20World%20This%20is%20my%20PlayGround%20for%20DSA.&fontColor=00000&fontSize=32&textBg=false&animation=fadeIn
+[![Capsule Render](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Hello%20World%20This%20is%20my%20PlayGround%20for%20DSA.&fontColor=000000&fontSize=32&textBg=false&animation=fadeIn&stroke=00ff00)]
 
 # About this Repository .
 
