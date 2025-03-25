@@ -54,7 +54,7 @@ On the Root Directory You will find several files within an specific LeetCode Ex
 
 At the same level as the root Directory, You will find several other folders,  They are :+1: 
 
-* [Algoritm](./Algorithms)
+* [Algorithm](./Algorithms)
 * [DataStructures](./DSA)
 * [PythonDSA](./pythondsa)
 * [SortingAlgos](./sorting_python)
